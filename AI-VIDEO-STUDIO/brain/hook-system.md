@@ -16,3 +16,11 @@ Hook keyword/number/identity on screen + spoken in first seconds; zero dead air,
 - Don't stack logo/intro/animation before hook unless client brand requires ≤0.8s sting.
 - If raw hook is weak/buried later: consider reordering strongest true line to front (flag in delivery note) or ask — never fabricate claim.
 - Showcase only: editor CTA/avatar may appear; client edit CTA goes at end (see templates).
+
+## V2 — claim-first hooks (reference-39) [EVIDENCE]
+Hook = claim/number/identity/contradiction/pain/product/result in frame 1; keyword visible by
+~1.0s; first reset/graphic by ~2.5s. Topic label alone is NOT a hook. Proven openers: pain
+expression + pain caption; benefit question + product raised to lens; consumption/product macro;
+styled result; abundance; founder "from X..." process tease; promise+timeframe+outcome;
+food in motion/finished hero; conditional choice tableau; boldest podcast claim then number
+card. Never logo/greeting/establishing shot. Frame-1 thumbnail test is mandatory.

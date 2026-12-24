@@ -25,3 +25,14 @@ Assets: authorized/royalty-free only; log source/license in project notes.
 - Notification/message bubble + logo pill as end CTA device.
 - Small rounded inset B-roll card over speaker when full-screen would lose authority.
 - Extreme punch/blur zoom only as a deliberate chapter transition, not default.
+
+## V2 — reset cadence & concrete proof (reference-39) [EVIDENCE]
+Premium reset every 2-3s, speaker 40-60%; card/word builds inside beats every 0.25-0.5s.
+Proof objects over concept diagrams: product macro, screenshot/photo inset on light card
+(caption split above/below), giant number card (support above, figure hero, object/label
+below), accumulating icon/logo cards in scene depth (shadow + slight rotation, over torso/
+behind shoulders), ordinal chapter cards, demonstrated CTA (cursor click/link badge).
+Light graphic cards alternate against dark speaker shots. Flash/light-leak only to enter/leave
+story/analogy sections; dissolve only cinematic register. Punch-in 1.12-1.25x held + reframe;
+slow push <=1.05x on stills/graphics. Restaurant cadence poles and testimonial packaging per
+templates. Abstract node/diagram resets are last resort, never the only reset.

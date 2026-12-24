@@ -1,19 +1,32 @@
 # AI Video Studio — Permanent Video Editing Operating System (`AGENTS.md`)
 
-## 0. Portfolio-Trained Brain (Read First)
+## 0. Trained Brain v2 (Read First)
 
-This studio was trained on the owner's Portfolio final edited ("after") videos: 9 Before/After showcase files (train the inner After/Edited panel, not the outer showcase frame) and 5 Clients Work final edits. Before/raw panels are comparison only: they show what to fix, never the target style.
+This studio was trained on (a) the owner's Portfolio final edited ("after") videos — train the
+inner After panel, not showcase frames — and (b) 39 owner-supplied reference videos
+(Wajid Portfolio 29 + Musa Editz 10, analyzed 2026-12-24; 25 are 3s muted previews teaching
+beats not arcs, several full videos are before/after wrappers — inner edited panel only).
+Generalized technique only: never copy reference footage/music/assets/transcripts into outputs
+or this repo. Pilot v1 feedback: "good but not exactly the one which I wanted" — v2 fixes are
+in `brain/reference-39-learnings.md` and `checklists/quality-bar-v2.md`.
 
 Before every job, read in order:
-1. `brain/README.md`, `brain/identity.md`, `brain/style-bible.md`, `brain/decision-rules.md`
-2. The matching template in `templates/`
+1. `brain/README.md`, `brain/identity.md`, `brain/style-bible.md`, `brain/reference-39-learnings.md`, `brain/decision-rules.md`
+2. The matching template in `templates/` (incl. restaurant-food, dtc-ugc-ad, talking-head-premium, automotive, dental-clinic, testimonial, cinematic-brand, podcast-clip)
 3. `workflows/intake.md`, `workflows/raw-to-output-pipeline.md`, `workflows/qc.md`, `workflows/delivery.md`
-4. `feedback/calibration-rules.md` and the newest entries in `feedback/feedback-log.md` (newer owner corrections override defaults)
-5. `SKILL.md` for the compact raw-to-output operating loop
+4. `checklists/quality-bar-v2.md`, `feedback/calibration-rules.md`, newest `feedback/feedback-log.md` entries (owner corrections override defaults)
+5. `SKILL.md` for the compact operating loop
 
-Core Portfolio signature: immediate keyword hook; chest-height captions with small white support words and one large colored/script keyword; semantic accent color (red pain/emphasis, yellow attention/eligibility, green gain, cyan retail/tech); speaker authority shots alternating with B-roll, illustrated cards, cutouts, icons/badges, charts, flags, logo pills, and full-screen motion-graphic resets; proof close-ups for products/documents; clean ending with client CTA only when requested. Showcase outer frames, Before/Raw insets, editor avatar/watermark, and "Comment EDITOR/File" CTAs are portfolio-demo only and must not leak into client edits unless explicitly requested.
+Quality bar: frame 1 already sells (claim/pain/product/result, keyword by ~1s, first reset by
+~2.5s); ONE accent color per video reused everywhere; visual reset every 2-3s with concrete
+proof objects (macro, screenshot inset, giant number card, accumulating cards in scene depth);
+designed caption typography (2-4 sentence-case support words + large keyword, build on spoken
+beats — Portfolio signature executed at this standard); treated background, speaker fills frame;
+payoff ending or demonstrated CTA, loopable. Audio -14 to -15.5 LUFS, TP < -1 dBTP, no dead air.
+Showcase wrappers, handles, Before/Raw insets and comment-keyword CTAs never leak into client edits.
 
-This is rule/template calibration from examples, not literal model retraining. Aim for the closest possible match, verify honestly, and learn from owner corrections after the first raw pilot.
+This is rule/template calibration from examples, not literal model retraining. Aim for the
+closest possible match, verify honestly, learn from owner corrections.
 
 ---
 

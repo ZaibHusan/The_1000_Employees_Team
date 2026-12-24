@@ -32,3 +32,14 @@ Thresholds are **[DEFAULT]** unless marked [EVIDENCE]/[RULE]. Log overrides in f
 
 ## Escalate/ask
 Rights unclear, factual claim unverifiable + risky, raw <720p vertical-equivalent, audio unintelligible, or client brand rules conflict with style bible.
+
+## V2 decision rules (reference-39)
+1. Classify archetype first; archetype picks caption system, cadence, grade, accent — then edit.
+2. If frame 1 does not sell muted, restructure before adding graphics.
+3. One accent lock beats semantic color variety; pain/gain colors only on true pain/gain beats.
+4. Concrete proof object beats diagram; diagram only when no proof exists.
+5. Reset schedule is planned on paper (every 2-3s premium) before rendering.
+6. 3s-preview references teach beats, not arcs — never claim a reference lacked CTA/audio.
+7. Showcase wrappers (before/after frames, handles, labels) are never client style.
+8. Improvements over references (lower thirds, TP limiting, >30s testimonial resets) are
+   labeled as fixes, not observed style.

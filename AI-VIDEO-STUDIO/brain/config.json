@@ -31,7 +31,14 @@
     ],
     "max_support_words": 5,
     "max_keywords_per_card": 1,
-    "sync_tolerance_ms": 80
+    "sync_tolerance_ms": 80,
+    "support_words_max": 4,
+    "keyword_scale_vs_support": [
+      2.5,
+      4.0
+    ],
+    "one_accent_per_video": true,
+    "sentence_case_support_default": true
   },
   "pacing": {
     "pause_trim_threshold_s": 0.35,
@@ -41,18 +48,24 @@
     ],
     "first_word_by_s": 0.2,
     "reset_every_s": [
-      5,
-      7
+      2,
+      3
     ],
     "broll_hold_s": [
       1.2,
       3.0
+    ],
+    "hook_keyword_by_s": 1.0,
+    "first_reset_by_s": 2.5,
+    "speaker_share_premium_pct": [
+      40,
+      60
     ]
   },
   "motion": {
     "punch_in_pct": [
-      105,
-      112
+      112,
+      125
     ],
     "graphic_in_ms": [
       150,
@@ -72,5 +85,6 @@
       8,
       12
     ]
-  }
+  },
+  "version": "2.0-reference39"
 }

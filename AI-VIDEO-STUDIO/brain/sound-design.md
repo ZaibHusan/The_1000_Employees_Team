@@ -17,3 +17,11 @@ Clipping, pumping ducking, SFX on every caption word, copyrighted music without 
 
 ## Portfolio loudness evidence
 Measured integrated loudness ranged about -24.0 to -7.9 LUFS across finals, with several true peaks at/above 0 dBTP. This inconsistency/clipping is **not** the target. Normalize every delivery to the studio standard above and report measured LUFS/TP in QC.
+
+## V2 — reference audio evidence
+Full references cluster -14 to -15 LUFS with continuous bed and zero silence >0.25-0.35s.
+Targets: talking head/DTC -14 to -14.5 LUFS LRA 2-4; podcast -14 to -14.5 LRA 4-6 (keep
+dynamics); testimonial/brand -14 to -16. TP always <= -1.0 dBTP — reference peaks over 0 and
+quiet outliers (-18 to -20 LUFS) are defects. SFX only on graphic resets/keyword hits/reveals;
+music ducked under voice; deliberate level drop only into CTA/end card. Category layers:
+restaurant sizzle/ASMR, automotive engine/impact, consumable open/pour ritual.

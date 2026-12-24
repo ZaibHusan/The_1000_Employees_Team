@@ -14,3 +14,11 @@
 
 ## QC frames
 Check: first frame, hook card, each reset type, longest caption, CTA/end frame — at full res.
+
+## V2 — background treatment & accent lock (reference-39) [EVIDENCE]
+Speaker fills frame (chest-up, >=60% width, head upper third); background darkened/blurred/
+vignetted or replaced; bottom/caption zone darkened so white type needs no box. One accent
+per video matched in set practicals, keywords, cards and graphic backgrounds. Boring
+backgrounds for DTC (product darkest/most saturated); warm saturated crushed-black grade for
+food; dark teal-shadow/warm-highlight for cinematic brand; bright high-key only for organic
+UGC/intro void. No letterbox in references — matte with rounded cards + vignette.

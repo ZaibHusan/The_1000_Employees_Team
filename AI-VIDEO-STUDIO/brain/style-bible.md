@@ -35,3 +35,12 @@ Exact fonts, caption Y position per framing, zoom amounts, transition types/dura
 - **Endings:** logo pill/card, notification bubble ("I'm stuck" style), comment keyword (showcase), or spoken follow/advice CTA. Hold end state long enough to read/act.
 - **Technical observed:** mostly 1080x1920 (some 1080x1918 or rotated 1920x1080), 30/60fps, H.264/HEVC + AAC 48kHz. Loudness varies widely (-24.0 to -7.9 LUFS; several true peaks above 0 dBTP). Do not copy clipping/quiet exports; deliver to studio QC target.
 - **Silence:** sampled finals have essentially no >0.35s dead silence at -35dB except a showcase end hold; speech/music bed is continuous.
+
+## V2 — reference-39 upgrade (2026-12-24)
+Owner supplied 39 Wajid/Musa reference videos after pilot v1 ("good but not exactly wanted").
+Full synthesis: brain/reference-39-learnings.md; breakdowns: examples/reference-39-breakdowns.md;
+templates: restaurant-food, dtc-ugc-ad, talking-head-premium, automotive, dental-clinic,
+testimonial, cinematic-brand, podcast-clip; gate: checklists/quality-bar-v2.md.
+Portfolio signature remains the house identity; v2 raises execution: one-accent lock, claim-first
+hook, 2-3s concrete resets, designed caption typography/animation, treated background/tighter
+crop, cards in scene depth, payoff ending.
