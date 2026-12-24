@@ -1,0 +1,12 @@
+# Breakdown Template — <pattern name, no client identifiers>
+- Source type: showcase-inner-After / client-final / before-comparison
+- Duration / format / template match:
+- Hook (0-3s): words, keyword treatment, first reset at __s
+- Beat map: timecode | spoken idea | visual (speaker/B-roll/card/chart) | caption keyword+color | SFX/music
+- Captions: position Y%, sizes, font feel, animation
+- Pacing: avg shot/reset interval, pause handling
+- Color/framing: grade, crop, safe zones
+- Sound: music genre/tempo/level, SFX hits
+- CTA: type, timing, hold
+- Steal this / never copy this:
+- Confidence: [EVIDENCE] observed / [DEFAULT] inferred — what to verify
